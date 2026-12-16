@@ -1,5 +1,7 @@
 # TripMemo: travel photo books in ChatGPT, Claude and other AI apps
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tripmemoapp-tripmemo-mcp-b2af9b13/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tripmemoapp-tripmemo-mcp-b2af9b13)
+
 <img src="tripmemo-logo.png" width="96" alt="TripMemo logo: a white shell shaped like an open book on a blue sky">
 
 Tell your AI where you went and see TripMemo photo book covers for that trip, with your title and year on them. Choose one and your book opens on tripmemo.app, ready for your photos. There you see every page before you order.
